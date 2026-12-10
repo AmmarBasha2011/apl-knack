@@ -3,7 +3,7 @@
  "package": "knack",
  "version": "1.0.0",
  "title": "مكتبة knack للغة APL",
- "description": "مكتبة knack للغة APL. كلمات عربية للغة APL تلف حزمة knack.",
+ "description": "إطار لبناء واجهات سطر الأوامر بأسماء عربية: إعدادات الأوامر وخياراتها.",
  "entry": "knack_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
